@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dullne | Cafetería</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/design-system.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">Dullne</div>
+        <ul class="nav-links">
+            <li><a href="index.html" class="ds-link">Inicio</a></li>
+        </ul>
+    </header>
+
+    <main class="ds-container">
+        <h1>Especificaciones del Sistema de Diseño</h1>
+
+        <section class="ds-section">
+            <h2>1. Colores (Custom Properties)</h2>
+            <div class="color-grid">
+                <div class="color-swatch">
+                    <div class="color-preview" style="background-color: var(--color-primario);"></div>
+                    <div class="color-info">
+                        <strong>Primario</strong>
+                        <code>--color-primario: #3d2b1f</code>
+                    </div>
+                </div>
+                <div class="color-swatch">
+                    <div class="color-preview" style="background-color: var(--color-secundario);"></div>
+                    <div class="color-info">
+                        <strong>Secundario</strong>
+                        <code>--color-secundario: #f5ebe0</code>
+                    </div>
+                </div>
+                <div class="color-swatch">
+                    <div class="color-preview" style="background-color: var(--color-acento);"></div>
+                    <div class="color-info">
+                        <strong>Acento</strong>
+                        <code>--color-acento: #d4a373</code>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="ds-section">
+            <h2>2. Tipografía</h2>
+            <div class="typo-example">
+                <p><strong>Fuente Títulos (Playfair Display):</strong></p>
+                <h1 style="margin: 0;">Heading 1 - El arte del buen café</h1>
+                <h2 style="margin: 0;">Heading 2 - Nuestra Esencia</h2>
+            </div>
+            <div class="typo-example">
+                <p><strong>Fuente Cuerpo (Montserrat):</strong></p>
+                <p>Este es un ejemplo de texto de párrafo. Se utiliza Montserrat para asegurar una lectura clara y moderna en todos los dispositivos.</p>
+            </div>
+        </section>
+
+        <section class="ds-section">
+            <h2>3. Espaciado y Layout</h2>
+            <p>Se utiliza una variable base de espaciado para mantener la consistencia.</p>
+            <div class="spacing-grid">
+                <div class="spacing-item">
+                    <code>--espaciado (1.5rem)</code>
+                    <div class="spacing-box" style="width: 1.5rem;"></div>
+                </div>
+                <div class="spacing-item">
+                    <code>Container Padding (4rem)</code>
+                    <div class="spacing-box" style="width: 4rem;"></div>
+                </div>
+            </div>
+            <p style="margin-top: 1rem;"><strong>Layout:</strong> Implementado con <strong>Flexbox</strong> para asegurar adaptabilidad.</p>
+        </section>
+
+            <div class="component-demo">
+                <button class="btn btn-primary">Botón Primario</button>
+                <button class="btn btn-secondary" style="width: auto;">Botón Secundario</button>
+                <div class="ds-input-demo">
+                    <label>Input Label</label>
+                    <input type="text" placeholder="Ejemplo de input">
+                </div>
+            </div>
+
+        <section class="ds-section">
+            <h2>5. Selectores Utilizados</h2>
+            <ul>
+                <li><strong>Etiqueta:</strong> <code>body</code>, <code>h1</code>, <code>a</code>, <code>img</code></li>
+                <li><strong>Clase:</strong> <code>.container</code>, <code>.btn</code>, <code>.navbar</code>, <code>.hero-section</code></li>
+                <li><strong>ID:</strong> <code>#main-header</code>, <code>#contact-form</code>, <code>#hero</code></li>
+            </ul>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <p>Design System Documentation - Dullne</p>
+    </footer>
+</body>
+</html>

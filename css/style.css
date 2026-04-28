@@ -1,0 +1,272 @@
+/* ==========================================
+   CUSTOM PROPERTIES (Variables)
+   ========================================== */
+:root {
+    --color-primario: #3d2b1f; 
+    --color-secundario: #f5ebe0; 
+    --color-acento: #d4a373; 
+    --color-texto: #333333;
+    --espaciado: 1.5rem;
+    --fuente-principal: 'Montserrat', sans-serif;
+    --fuente-titulo: 'Playfair Display', serif;
+    --borde-radius: 8px;
+    --sombra: 0 10px 30px rgba(0, 0, 0, 0.05);
+    --sombra-hover: 0 15px 40px rgba(0, 0, 0, 0.1);
+    --transicion: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+/* ==========================================
+   SELECTORES POR ETIQUETA (Base Styles)
+   ========================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--fuente-principal);
+    line-height: 1.8;
+    color: var(--color-texto);
+    background-color: #fafafa;
+    overflow-x: hidden;
+}
+
+h1, h2 {
+    font-family: var(--fuente-titulo);
+    margin-bottom: var(--espaciado);
+    line-height: 1.1;
+    color: var(--color-primario);
+}
+
+h1 { font-size: 2.8rem; font-weight: 700; }
+h2 { font-size: 2.2rem; }
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: var(--transicion);
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+ul {
+    list-style: none;
+}
+
+/* ==========================================
+   SELECTORES DE CLASE (Components & Layout)
+   ========================================== */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 4rem var(--espaciado);
+}
+
+.navbar {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    padding: 1.2rem 1rem;
+    background-color: var(--color-primario);
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-family: var(--fuente-titulo);
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: var(--color-acento);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.nav-links {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.9rem;
+}
+
+.nav-links a:hover {
+    color: var(--color-acento);
+}
+
+.ds-link {
+    font-family: var(--fuente-principal) !important;
+    font-weight: 700;
+    color: var(--color-acento) !important;
+    text-transform: none;
+}
+
+.ds-link:hover {
+    color: white !important;
+}
+
+/* Hero Section */
+.hero-section {
+    height: 80vh;
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('../assets/coffee_hero.png');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.hero-content h1 {
+    font-size: 3.5rem;
+    color: white;
+    text-shadow: 0 4px 10px rgba(0,0,0,0.5);
+    margin-bottom: 1rem;
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    padding: 0.8rem 1.8rem;
+    border-radius: 50px;
+    font-weight: 700;
+    cursor: pointer;
+    border: none;
+    transition: var(--transicion);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 0.8rem;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--sombra-hover);
+}
+
+.btn:active {
+    transform: translateY(0);
+}
+
+.btn-primary {
+    background-color: var(--color-acento);
+    color: white;
+}
+
+.btn-primary:hover {
+    background-color: #bc8a5f;
+}
+
+.btn-secondary {
+    background-color: var(--color-primario);
+    color: white;
+    width: 100%;
+}
+
+/* Section About */
+.about-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+    align-items: center;
+}
+
+.img-responsive {
+    border-radius: var(--borde-radius);
+    box-shadow: var(--sombra);
+}
+
+/* Contact Form */
+.contact-section {
+    background-color: var(--color-secundario);
+    display: flex;
+    justify-content: center;
+}
+
+.contact-card {
+    background: white;
+    padding: 4rem;
+    border-radius: 20px;
+    box-shadow: var(--sombra);
+    width: 100%;
+    max-width: 700px;
+    text-align: center;
+}
+
+.form-group {
+    margin-bottom: 2rem;
+    text-align: left;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: bold;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 0.8rem;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-family: inherit;
+}
+
+/* Footer */
+.main-footer {
+    background-color: var(--color-primario);
+    color: white;
+    text-align: center;
+    padding: 2rem;
+    margin-top: 4rem;
+}
+
+/* ==========================================
+   SELECTORES DE ID (Specific Elements)
+   ========================================== */
+#main-header {
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+#contact-form {
+    display: flex;
+    flex-direction: column;
+}
+
+/* ==========================================
+   RESPONSIVE DESIGN (Media Queries)
+   ========================================== */
+@media (min-width: 768px) {
+    /* Cambio de layout a 2 columnas */
+    .navbar {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .about-grid {
+        flex-direction: row;
+    }
+
+    .about-text, .about-image {
+        flex: 1;
+    }
+
+    h1 { font-size: 4.5rem; letter-spacing: -1px; }
+    h2 { font-size: 2.5rem; }
+
+    .hero-content h1 {
+        font-size: 5.5rem;
+    }
+}

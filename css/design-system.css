@@ -1,0 +1,133 @@
+.ds-container {
+    max-width: 1000px;
+    margin: 1rem auto;
+    padding: 1rem;
+}
+
+.ds-section {
+    margin-bottom: 3rem;
+}
+
+.ds-section h2 {
+    font-size: 1.5rem;
+    border-bottom: 2px solid var(--color-secundario);
+    padding-bottom: 0.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.ds-container h1 {
+    font-size: 2rem;
+    margin-bottom: 3rem;
+    text-align: left;
+}
+
+/* Color Grid */
+.color-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 1.5rem;
+}
+
+.color-swatch {
+    border-radius: var(--borde-radius);
+    overflow: hidden;
+    box-shadow: var(--sombra);
+    background: white;
+}
+
+.color-preview {
+    height: 100px;
+}
+
+.color-info {
+    padding: 1rem;
+}
+
+.color-info code {
+    display: block;
+    font-size: 0.9rem;
+    color: #666;
+}
+
+/* Typography */
+.typo-example {
+    margin-bottom: 3rem;
+    padding: 2rem;
+    background: #ffffff;
+    border-radius: var(--borde-radius);
+    border: 1px solid #f0f0f0;
+}
+
+.typo-example h1, .typo-example h2, .typo-example p {
+    margin-bottom: 2rem;
+}
+
+/* Spacing */
+.spacing-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.spacing-item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.spacing-box {
+    background: var(--color-acento);
+    height: 20px;
+}
+
+/* Components */
+.component-demo {
+    display: flex;
+    gap: 2rem;
+    flex-wrap: wrap;
+    background: #ffffff;
+    padding: 3rem;
+    border-radius: var(--borde-radius);
+    border: 1px solid #f0f0f0;
+    align-items: center;
+}
+
+.ds-input-demo {
+    width: 100%;
+    max-width: 250px;
+}
+
+.ds-input-demo label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 700;
+    font-size: 0.9rem;
+}
+
+.ds-input-demo input {
+    width: 100%;
+    padding: 0.7rem;
+    border: 1px solid #e0e0e0;
+    border-radius: 4px;
+    font-family: inherit;
+}
+
+/* Media Query para corregir el header del DS en mobile */
+@media (max-width: 600px) {
+    .navbar .logo {
+        font-size: 1.2rem;
+        text-align: center;
+        width: 100%;
+    }
+
+    .navbar nav {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+    }
+
+    .navbar .btn {
+        width: 100%;
+        text-align: center;
+    }
+}

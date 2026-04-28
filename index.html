@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dullne| Cafetería</title>
+    <meta name="description" content="Disfruta del mejor café de especialidad en un ambiente acogedor. Aroma & Grano, tu lugar ideal.">
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header id="main-header">
+        <nav class="navbar">
+            <div class="logo">Dullne</div>
+            <ul class="nav-links">
+                <li><a href="#hero">Inicio</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+                <li><a href="design-system.html" class="ds-link">Design System</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero" class="hero-section">
+            <div class="hero-content">
+                <h1>El arte de un buen café</h1>
+                <p>Cada grano cuenta una historia de pasión y calidad superior.</p>
+                <a href="#contacto" class="btn btn-primary">Reserva una Mesa</a>
+            </div>
+        </section>
+
+        <section id="nosotros" class="about-section container">
+            <div class="about-grid">
+                <div class="about-text">
+                    <h2>Nuestra Esencia</h2>
+                    <p>En Dullneseleccionamos los mejores granos de origen para ofrecerte una experiencia sensorial única. Nuestro compromiso es con el sabor y la comunidad.</p>
+                </div>
+                <div class="about-image">
+                    <img src="assets/coffee_hero.png" alt="Taza de café latte con arte" class="img-responsive">
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto" class="contact-section container">
+            <div class="contact-card">
+                <h2>Contáctanos</h2>
+                <p>Déjanos tus datos y te enviaremos una cortesía para tu próxima visita.</p>
+                <form id="contact-form">
+                    <div class="form-group">
+                        <label for="nombre">Nombre</label>
+                        <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Correo Electrónico</label>
+                        <input type="email" id="email" name="email" placeholder="tu@email.com" required>
+                    </div>
+                    <button type="submit" class="btn btn-secondary">Enviar Mensaje</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <p>&copy; 2026 Dullne. Todos los derechos reservados.</p>
+        <p><a href="design-system.html" style="color: var(--color-acento); font-size: 0.9rem;">Ver Design System</a></p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
